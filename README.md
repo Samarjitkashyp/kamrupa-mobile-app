@@ -30,10 +30,12 @@ All accounts, posts, reels, stories, reactions, messages, and communities sync i
 ## Quick Start
 
 ### 1. Prerequisites
+
 - Flutter SDK `3.24+` (Dart `3.10+`)
 - Running instance of **[Kamrupa Backend](https://github.com/Samarjitkashyp/kamrupa)** (`uvicorn app.main:app --host 0.0.0.0 --port 8000`)
 
 ### 2. Install & Run
+
 ```bash
 git clone https://github.com/Samarjitkashyp/kamrupa-mobile-app.git
 cd kamrupa-mobile-app
@@ -43,16 +45,20 @@ flutter run
 ```
 
 ### 3. Verify
+
 ```bash
 flutter analyze
 flutter test
 ```
 
 ### 4. Connecting on a Physical Device (Same Wi-Fi)
+
 1. Start the backend bound to all interfaces:
+
    ```bash
    uvicorn app.main:app --host 0.0.0.0 --port 8000
    ```
+
 2. In the mobile app, tap **Server** on the login screen (or **Drawer → Settings & privacy → Server Connection**) and enter your machine's LAN URL (e.g., `http://192.168.x.x:8000`).
 
 ---
